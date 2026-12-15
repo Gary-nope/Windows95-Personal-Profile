@@ -3,22 +3,22 @@
     "public_repos": 4,
     "followers": 4,
     "following": 8,
-    "stars": 6
+    "stars": 7
   },
   "projects": [
+    {
+      "name": "KARDS-Assets",
+      "description": "A public KARDS assets repository.",
+      "html_url": "https://github.com/Gary-nope/KARDS-Assets",
+      "language": "JavaScript",
+      "stars": 7
+    },
     {
       "name": "Windows95-Personal-Profile",
       "description": "My personal profile with Windows-95 theme.",
       "html_url": "https://github.com/Gary-nope/Windows95-Personal-Profile",
       "language": "JavaScript",
       "stars": 0
-    },
-    {
-      "name": "KARDS-Assets",
-      "description": "A public KARDS assets repository.",
-      "html_url": "https://github.com/Gary-nope/KARDS-Assets",
-      "language": "JavaScript",
-      "stars": 6
     },
     {
       "name": "AI-Drum-Transcriber-Workflow",
@@ -35,5 +35,5 @@
       "stars": 0
     }
   ],
-  "updated_at": "2026-12-14T20:23:46.253Z"
+  "updated_at": "2026-12-15T18:16:12.809Z"
 }
